@@ -1,0 +1,1323 @@
+{
+  "dataset": "retrieval_labels.json",
+  "dataset_hash": "8c7d0cfc0cad5945744d8bb3605cefcce4d68019708eca9866bc0a928d01a669",
+  "description": "Small classroom relevance judgments, not a production benchmark. Labels identify relevant chunks through original source requirement references.",
+  "embedding": {
+    "backend": "hashing",
+    "model": "hashing-word-ngrams-v1",
+    "dimensions": 4096,
+    "normalized": true,
+    "input_format": "heading-path-v1"
+  },
+  "reranker": "none",
+  "token_backend": "conservative",
+  "retrieval_settings": {
+    "chunk_words": 160,
+    "chunk_overlap": 30,
+    "retrieval_candidates": 40,
+    "rrf_k": 60,
+    "min_relevance": 0.0,
+    "min_vector_score": 0.0,
+    "min_rerank_score": 0.0,
+    "context_char_budget": 12000,
+    "context_token_budget": 8000
+  },
+  "results": {
+    "vector": {
+      "k": 3,
+      "mode": "vector",
+      "queries": 14,
+      "metrics": {
+        "recall_at_k": 0.928571,
+        "precision_at_k": 0.333333,
+        "mrr": 0.809524
+      },
+      "per_query": [
+        {
+          "id": "lockout",
+          "query": "account lock 5 failed login 15 minutes",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "exact-id",
+          "query": "FR-5",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 0.3333333333333333,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "loan-limits",
+          "query": "loan amount minimum maximum rejection",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 0.5,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "rejection",
+          "query": "loan officer rejection reason",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "notification",
+          "query": "notify customer email SMS status",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "latency",
+          "query": "response within 3 seconds",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "encryption",
+          "query": "personal data at rest in transit encrypt",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "1. Overview",
+              "requirement_refs": []
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "authority",
+          "query": "who may approve applications",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "1. Overview",
+              "requirement_refs": []
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "repayment",
+          "query": "monthly repayment computation fixed rate",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Repayment Calculation",
+              "requirement_refs": [
+                "BR-202"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "file-proof",
+          "query": "file format customer income proof upload",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "paraphrase",
+          "query": "how long is access suspended after repeated authentication errors",
+          "recall_at_k": 0.0,
+          "precision_at_k": 0.0,
+          "mrr": 0.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Repayment Calculation",
+              "requirement_refs": [
+                "BR-202"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "eligibility",
+          "query": "eligibility age legal adulthood",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "multi-topic",
+          "query": "FR-3 NFR-2",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "mrr": 0.5,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            }
+          ],
+          "relevant_chunks": 2
+        },
+        {
+          "id": "audit",
+          "query": "immutable audit logs seven years retention",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Audit Trail",
+              "requirement_refs": [
+                "NFR-201"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        }
+      ]
+    },
+    "keyword": {
+      "k": 3,
+      "mode": "keyword",
+      "queries": 14,
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.357143,
+        "mrr": 1.0
+      },
+      "per_query": [
+        {
+          "id": "lockout",
+          "query": "account lock 5 failed login 15 minutes",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "exact-id",
+          "query": "FR-5",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "loan-limits",
+          "query": "loan amount minimum maximum rejection",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Repayment Calculation",
+              "requirement_refs": [
+                "BR-202"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "rejection",
+          "query": "loan officer rejection reason",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "notification",
+          "query": "notify customer email SMS status",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "latency",
+          "query": "response within 3 seconds",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "encryption",
+          "query": "personal data at rest in transit encrypt",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "1. Overview",
+              "requirement_refs": []
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "authority",
+          "query": "who may approve applications",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "1. Overview",
+              "requirement_refs": []
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "repayment",
+          "query": "monthly repayment computation fixed rate",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Repayment Calculation",
+              "requirement_refs": [
+                "BR-202"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "file-proof",
+          "query": "file format customer income proof upload",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "paraphrase",
+          "query": "how long is access suspended after repeated authentication errors",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "eligibility",
+          "query": "eligibility age legal adulthood",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "multi-topic",
+          "query": "FR-3 NFR-2",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            }
+          ],
+          "relevant_chunks": 2
+        },
+        {
+          "id": "audit",
+          "query": "immutable audit logs seven years retention",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Audit Trail",
+              "requirement_refs": [
+                "NFR-201"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        }
+      ]
+    },
+    "hybrid": {
+      "k": 3,
+      "mode": "hybrid",
+      "queries": 14,
+      "metrics": {
+        "recall_at_k": 1.0,
+        "precision_at_k": 0.357143,
+        "mrr": 0.964286
+      },
+      "per_query": [
+        {
+          "id": "lockout",
+          "query": "account lock 5 failed login 15 minutes",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "exact-id",
+          "query": "FR-5",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "loan-limits",
+          "query": "loan amount minimum maximum rejection",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "rejection",
+          "query": "loan officer rejection reason",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "notification",
+          "query": "notify customer email SMS status",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "latency",
+          "query": "response within 3 seconds",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "encryption",
+          "query": "personal data at rest in transit encrypt",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "1. Overview",
+              "requirement_refs": []
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "authority",
+          "query": "who may approve applications",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Approval Authority",
+              "requirement_refs": [
+                "BR-201"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "1. Overview",
+              "requirement_refs": []
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "repayment",
+          "query": "monthly repayment computation fixed rate",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Repayment Calculation",
+              "requirement_refs": [
+                "BR-202"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "file-proof",
+          "query": "file format customer income proof upload",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "paraphrase",
+          "query": "how long is access suspended after repeated authentication errors",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 0.5,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Repayment Calculation",
+              "requirement_refs": [
+                "BR-202"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "eligibility",
+          "query": "eligibility age legal adulthood",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        },
+        {
+          "id": "multi-topic",
+          "query": "FR-3 NFR-2",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.6666666666666666,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "sample_brd.md",
+              "section": "5. Non-Functional Requirements",
+              "requirement_refs": [
+                "NFR-1",
+                "NFR-2"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "2. User Registration and Login",
+              "requirement_refs": [
+                "FR-1",
+                "FR-2",
+                "FR-3"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "4. Review and Approval",
+              "requirement_refs": [
+                "FR-7",
+                "FR-8",
+                "FR-9"
+              ]
+            }
+          ],
+          "relevant_chunks": 2
+        },
+        {
+          "id": "audit",
+          "query": "immutable audit logs seven years retention",
+          "recall_at_k": 1.0,
+          "precision_at_k": 0.3333333333333333,
+          "mrr": 1.0,
+          "retrieved": [
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Audit Trail",
+              "requirement_refs": [
+                "NFR-201"
+              ]
+            },
+            {
+              "doc": "retrieval_demo.md",
+              "section": "Applicant Eligibility",
+              "requirement_refs": [
+                "BR-203"
+              ]
+            },
+            {
+              "doc": "sample_brd.md",
+              "section": "3. Loan Application",
+              "requirement_refs": [
+                "FR-4",
+                "FR-5",
+                "FR-6"
+              ]
+            }
+          ],
+          "relevant_chunks": 1
+        }
+      ]
+    }
+  }
+}

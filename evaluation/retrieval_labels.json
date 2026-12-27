@@ -1,0 +1,153 @@
+{
+  "description": "Small classroom relevance judgments, not a production benchmark. Labels identify relevant chunks through original source requirement references.",
+  "corpus": [
+    "sample_docs/sample_brd.md",
+    "sample_docs/retrieval_demo.md"
+  ],
+  "queries": [
+    {
+      "id": "lockout",
+      "query": "account lock 5 failed login 15 minutes",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-3"
+        }
+      ]
+    },
+    {
+      "id": "exact-id",
+      "query": "FR-5",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-5"
+        }
+      ]
+    },
+    {
+      "id": "loan-limits",
+      "query": "loan amount minimum maximum rejection",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-5"
+        }
+      ]
+    },
+    {
+      "id": "rejection",
+      "query": "loan officer rejection reason",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-8"
+        }
+      ]
+    },
+    {
+      "id": "notification",
+      "query": "notify customer email SMS status",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-9"
+        }
+      ]
+    },
+    {
+      "id": "latency",
+      "query": "response within 3 seconds",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "NFR-1"
+        }
+      ]
+    },
+    {
+      "id": "encryption",
+      "query": "personal data at rest in transit encrypt",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "NFR-2"
+        }
+      ]
+    },
+    {
+      "id": "authority",
+      "query": "who may approve applications",
+      "relevant": [
+        {
+          "doc": "retrieval_demo.md",
+          "requirement_ref": "BR-201"
+        }
+      ]
+    },
+    {
+      "id": "repayment",
+      "query": "monthly repayment computation fixed rate",
+      "relevant": [
+        {
+          "doc": "retrieval_demo.md",
+          "requirement_ref": "BR-202"
+        }
+      ]
+    },
+    {
+      "id": "file-proof",
+      "query": "file format customer income proof upload",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-6"
+        }
+      ]
+    },
+    {
+      "id": "paraphrase",
+      "query": "how long is access suspended after repeated authentication errors",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-3"
+        }
+      ]
+    },
+    {
+      "id": "eligibility",
+      "query": "eligibility age legal adulthood",
+      "relevant": [
+        {
+          "doc": "retrieval_demo.md",
+          "requirement_ref": "BR-203"
+        }
+      ]
+    },
+    {
+      "id": "multi-topic",
+      "query": "FR-3 NFR-2",
+      "relevant": [
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "FR-3"
+        },
+        {
+          "doc": "sample_brd.md",
+          "requirement_ref": "NFR-2"
+        }
+      ]
+    },
+    {
+      "id": "audit",
+      "query": "immutable audit logs seven years retention",
+      "relevant": [
+        {
+          "doc": "retrieval_demo.md",
+          "requirement_ref": "NFR-201"
+        }
+      ]
+    }
+  ]
+}

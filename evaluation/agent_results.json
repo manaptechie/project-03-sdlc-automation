@@ -1,0 +1,236 @@
+{
+  "provider": "mock",
+  "groundedness_percent": 100.0,
+  "mapped_criterion_coverage": 100.0,
+  "requirement_coverage": {
+    "requirements_total": 11,
+    "requirements_with_stories": 11,
+    "requirements_with_tests": 11,
+    "story_percent": 100.0,
+    "test_percent": 100.0,
+    "requirements_without_stories": [],
+    "requirements_without_tests": [],
+    "traceability": [
+      {
+        "requirement_id": "REQ-ff955afa7a9ce2d19e5a5798a191dea3343c96ce1f11d5d78a3aa7d474543f8e",
+        "story_ids": [
+          "US-001"
+        ],
+        "criterion_ids": [
+          "US-001-AC-001",
+          "US-001-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-001",
+          "TC-002"
+        ],
+        "tested_criterion_ids": [
+          "US-001-AC-001",
+          "US-001-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-ad10c083f20e10d9ec7aaf36cc0f31c73768b5c891a386cdbb58f2e96ad6f9ba",
+        "story_ids": [
+          "US-002"
+        ],
+        "criterion_ids": [
+          "US-002-AC-001",
+          "US-002-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-003",
+          "TC-004"
+        ],
+        "tested_criterion_ids": [
+          "US-002-AC-001",
+          "US-002-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-18b202f6695f0d5e602792ee3396274e74f75011d0a48de9cf05cf1d66aaccbc",
+        "story_ids": [
+          "US-003"
+        ],
+        "criterion_ids": [
+          "US-003-AC-001",
+          "US-003-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-005",
+          "TC-006"
+        ],
+        "tested_criterion_ids": [
+          "US-003-AC-001",
+          "US-003-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-6fb8174c8eee71a0bd38ff13587546f1bddd107cb2e6b6e2d4b65637d0a09051",
+        "story_ids": [
+          "US-004"
+        ],
+        "criterion_ids": [
+          "US-004-AC-001",
+          "US-004-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-007",
+          "TC-008"
+        ],
+        "tested_criterion_ids": [
+          "US-004-AC-001",
+          "US-004-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-f664ddbf1846be4e3d7bcf21ab6b19bc223230e55caf02640021d3e99fa9a163",
+        "story_ids": [
+          "US-005"
+        ],
+        "criterion_ids": [
+          "US-005-AC-001",
+          "US-005-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-009",
+          "TC-010"
+        ],
+        "tested_criterion_ids": [
+          "US-005-AC-001",
+          "US-005-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-6a75ce1177e9dc83dbe48f7491088a3003722c449cd89ea7042852756982904c",
+        "story_ids": [
+          "US-006"
+        ],
+        "criterion_ids": [
+          "US-006-AC-001",
+          "US-006-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-011",
+          "TC-012"
+        ],
+        "tested_criterion_ids": [
+          "US-006-AC-001",
+          "US-006-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-c88ee27f9b2cc337582ed7f7b57a34af71d17739b7d65072f4bb0db6b87b02fb",
+        "story_ids": [
+          "US-007"
+        ],
+        "criterion_ids": [
+          "US-007-AC-001",
+          "US-007-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-013",
+          "TC-014"
+        ],
+        "tested_criterion_ids": [
+          "US-007-AC-001",
+          "US-007-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-53277115acad62af8389385903949c2f42d0b1ea56ce90e5613ad355bfe1ef47",
+        "story_ids": [
+          "US-008"
+        ],
+        "criterion_ids": [
+          "US-008-AC-001",
+          "US-008-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-015",
+          "TC-016"
+        ],
+        "tested_criterion_ids": [
+          "US-008-AC-001",
+          "US-008-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-c6a920ac0c9462fb90b7bf3402b7b2e1bb1dc9aae041509caff8a78114fc4107",
+        "story_ids": [
+          "US-009"
+        ],
+        "criterion_ids": [
+          "US-009-AC-001",
+          "US-009-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-017",
+          "TC-018"
+        ],
+        "tested_criterion_ids": [
+          "US-009-AC-001",
+          "US-009-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-a3a0ae1b466af1b5b54ce4a7ffd1b0e7f62403bf0eb4587bed75d1a86f8cd60f",
+        "story_ids": [
+          "US-010"
+        ],
+        "criterion_ids": [
+          "US-010-AC-001",
+          "US-010-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-019",
+          "TC-020"
+        ],
+        "tested_criterion_ids": [
+          "US-010-AC-001",
+          "US-010-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      },
+      {
+        "requirement_id": "REQ-42f0b03645d799747ef9fd74020a75f800e6695a3847898975051b552b4f594d",
+        "story_ids": [
+          "US-011"
+        ],
+        "criterion_ids": [
+          "US-011-AC-001",
+          "US-011-AC-002"
+        ],
+        "test_case_ids": [
+          "TC-021",
+          "TC-022"
+        ],
+        "tested_criterion_ids": [
+          "US-011-AC-001",
+          "US-011-AC-002"
+        ],
+        "all_mapped_criteria_tested": true
+      }
+    ],
+    "coverage_type": "validated_mapping",
+    "semantic_verification": {
+      "status": "not_performed",
+      "percent": null
+    }
+  },
+  "semantic_status": "unverified",
+  "latency_seconds": 0.011,
+  "calls": 20,
+  "input_tokens_estimated": 49590,
+  "output_tokens_estimated": 26612,
+  "limitations": "Offline heuristic quality is not evidence of real-model semantic correctness"
+}

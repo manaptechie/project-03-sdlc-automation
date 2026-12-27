@@ -1,0 +1,57 @@
+.login-screen {
+  min-height: 100dvh;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  background:
+    radial-gradient(ellipse at 50% 0%, #1b3557, transparent 65%),
+    linear-gradient(120deg, #0c111a, #111a26);
+}
+
+.login-card {
+  width: min(100%, 420px);
+  padding: clamp(24px, 5vw, 40px);
+  background: #161f2c;
+  border: 1px solid #33445b;
+  border-radius: 20px;
+  box-shadow: 0 24px 80px #0006;
+}
+
+.login-brand {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  color: #c3dcff;
+  font-size: 17px;
+  font-weight: 600;
+  margin-bottom: 32px;
+}
+
+.login-card h1 { font-size: 30px; letter-spacing: -0.03em; margin: 0; }
+.login-card p { color: #afbed2; margin: 4px 0 28px; }
+.login-card label { display: grid; gap: 7px; margin: 18px 0; color: #d6e1f0; }
+.login-card input { width: 100%; min-height: 46px; background: #0f1723; padding: 10px 12px; }
+.login-card [role="alert"] { color: #ffb5b2; }
+.login-card button {
+  width: 100%;
+  margin-top: 12px;
+  min-height: 46px;
+  background: #83bbff;
+  color: #0a1a30;
+  font-weight: 700;
+}
+.login-card button:hover:not(:disabled) { background: #a2cdff; }
+.auth-switch { text-align: center; margin-top: 20px; color: #afbed2; }
+.auth-switch button[type="button"] {
+  width: auto;
+  min-height: 32px;
+  margin: 0;
+  padding: 0 4px;
+  background: transparent;
+  border: none;
+  color: #92c5ff;
+}
+.auth-switch button[type="button"]:hover:not(:disabled) {
+  background: transparent;
+  text-decoration: underline;
+}

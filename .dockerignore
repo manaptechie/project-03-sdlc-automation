@@ -1,0 +1,11 @@
+.env
+data/
+.venv
+.git
+**/users.json
+**/users.json.tmp
+frontend/node_modules
+frontend/dist
+.pytest_cache
+.pytest-tmp-*
+**/__pycache__
